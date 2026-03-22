@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "profileId": "jr-vehicle-demo",
+  "profileLabel": "JR Auto Solutions — motorway & utility vehicle",
+  "hardware": {
+    "driver": "none",
+    "host": "192.168.1.100",
+    "port": 502,
+    "unitId": 1
+  },
+  "views": [
+    { "id": "warning_lights", "title": "Warning lights", "order": 0 },
+    { "id": "additional_lights", "title": "Additional lights", "order": 1 }
+  ],
+  "outputs": [
+    {
+      "id": "strobes_front",
+      "hardwareIndex": 0,
+      "label": "Strobes — front (grille / bumper)",
+      "viewId": "warning_lights",
+      "modes": ["on_off", "timed", "flash"],
+      "safety": "critical"
+    },
+    {
+      "id": "strobes_rear",
+      "hardwareIndex": 1,
+      "label": "Strobes — rear",
+      "viewId": "warning_lights",
+      "modes": ["on_off", "timed", "flash"],
+      "safety": "critical"
+    },
+    {
+      "id": "roof_beacons",
+      "hardwareIndex": 2,
+      "label": "Roof amber beacons",
+      "viewId": "warning_lights",
+      "modes": ["on_off", "timed", "flash"],
+      "safety": "critical"
+    },
+    {
+      "id": "led_lightbar",
+      "hardwareIndex": 3,
+      "label": "LED warning lightbar",
+      "viewId": "warning_lights",
+      "modes": ["on_off", "timed", "flash"],
+      "safety": "critical"
+    },
+    {
+      "id": "side_flashers",
+      "hardwareIndex": 4,
+      "label": "Side flashers / repeaters",
+      "viewId": "warning_lights",
+      "modes": ["on_off", "timed", "flash"],
+      "safety": "critical"
+    },
+    {
+      "id": "wig_wag",
+      "hardwareIndex": 5,
+      "label": "Wig-wag (alternating flash)",
+      "viewId": "warning_lights",
+      "modes": ["on_off", "timed", "flash"],
+      "safety": "critical"
+    },
+    {
+      "id": "vms_board",
+      "hardwareIndex": 6,
+      "label": "VMS board (variable message)",
+      "viewId": "warning_lights",
+      "modes": ["on_off", "timed", "flash"],
+      "safety": "critical"
+    },
+    {
+      "id": "grille_emergency_led",
+      "hardwareIndex": 7,
+      "label": "Grille emergency LED kit",
+      "viewId": "warning_lights",
+      "modes": ["on_off", "timed", "flash"],
+      "safety": "critical"
+    },
+    {
+      "id": "chevron_strip",
+      "hardwareIndex": 8,
+      "label": "Rear chevron LED strip",
+      "viewId": "warning_lights",
+      "modes": ["on_off", "timed", "flash"],
+      "safety": "critical"
+    },
+    {
+      "id": "corner_strobes",
+      "hardwareIndex": 9,
+      "label": "Corner / mirror strobes",
+      "viewId": "warning_lights",
+      "modes": ["on_off", "timed", "flash"],
+      "safety": "normal"
+    },
+    {
+      "id": "scene_lights",
+      "hardwareIndex": 10,
+      "label": "Scene lights (work area)",
+      "viewId": "additional_lights",
+      "modes": ["on_off", "timed", "flash"],
+      "safety": "normal"
+    },
+    {
+      "id": "driving_light_bar",
+      "hardwareIndex": 11,
+      "label": "Driving light bar (roof)",
+      "viewId": "additional_lights",
+      "modes": ["on_off", "timed", "flash"],
+      "safety": "normal"
+    },
+    {
+      "id": "driving_spots",
+      "hardwareIndex": 12,
+      "label": "Driving spots / pods",
+      "viewId": "additional_lights",
+      "modes": ["on_off", "timed", "flash"],
+      "safety": "normal"
+    },
+    {
+      "id": "load_bay_flood",
+      "hardwareIndex": 13,
+      "label": "Load bay flood lights",
+      "viewId": "additional_lights",
+      "modes": ["on_off", "timed", "flash"],
+      "safety": "normal"
+    },
+    {
+      "id": "reverse_lamps",
+      "hardwareIndex": 14,
+      "label": "Reverse lamps",
+      "viewId": "additional_lights",
+      "modes": ["on_off", "timed", "flash"],
+      "safety": "normal"
+    },
+    {
+      "id": "step_access_lights",
+      "hardwareIndex": 15,
+      "label": "Step & access lights",
+      "viewId": "additional_lights",
+      "modes": ["on_off", "timed", "flash"],
+      "safety": "normal"
+    },
+    {
+      "id": "interior_work_lights",
+      "hardwareIndex": 16,
+      "label": "Interior load-area work lights",
+      "viewId": "additional_lights",
+      "modes": ["on_off", "timed", "flash"],
+      "safety": "normal"
+    },
+    {
+      "id": "puddle_lamps",
+      "hardwareIndex": 17,
+      "label": "Puddle / approach lamps",
+      "viewId": "additional_lights",
+      "modes": ["on_off", "timed", "flash"],
+      "safety": "normal"
+    },
+    {
+      "id": "bumper_work_led",
+      "hardwareIndex": 18,
+      "label": "Bumper-mounted work LEDs",
+      "viewId": "additional_lights",
+      "modes": ["on_off", "timed", "flash"],
+      "safety": "normal"
+    },
+    {
+      "id": "rock_underbody",
+      "hardwareIndex": 19,
+      "label": "Underbody / rock lights",
+      "viewId": "additional_lights",
+      "modes": ["on_off", "timed", "flash"],
+      "safety": "normal"
+    },
+    {
+      "id": "wide_beam_fog",
+      "hardwareIndex": 20,
+      "label": "Wide-beam / fog work lamps",
+      "viewId": "additional_lights",
+      "modes": ["on_off", "timed", "flash"],
+      "safety": "normal"
+    }
+  ],
+  "overviewCards": [
+    { "id": "card-warning", "viewId": "warning_lights", "order": 0 },
+    { "id": "card-additional", "viewId": "additional_lights", "order": 1 }
+  ],
+  "ui": {
+    "theme": "dark"
+  }
+}
